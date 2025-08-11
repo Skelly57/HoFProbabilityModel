@@ -1,4 +1,4 @@
-# HoFProbabilityModel
+# HoF Probability Model
 A statistical model for calculating a player's chance of making the Hall of Fame
 
 players.csv contains all players in the dataset, their data, and their Hall of Fame probability
